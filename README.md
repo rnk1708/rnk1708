@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Ronak Maheria 👋
 
-<!--
-**rnk1708/rnk1708** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+QA Engineer with hands-on experience in manual and automation testing, previously at **Tech Mahindra**, plus customer-support and team-lead experience. I build test automation frameworks and document what I learn in public.
 
-Here are some ideas to get you started:
+## 🔧 What I work with
+- **Automation:** Playwright, Selenium WebDriver, TestNG, Cucumber (BDD)
+- **API testing:** Postman, REST Assured
+- **Languages:** Java, JavaScript, TypeScript
+- **Tools:** Git/GitHub, Jenkins, Allure & HTML reporting
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Featured work
+- **[OrangeHRM Playwright Automation](https://github.com/rnk1708/OrangeHRM-Playwright-Automation)** — UI automation framework (Page Object Model) covering Login, Admin, Recruitment and My Info: 33 documented test cases, data-driven tests, Allure reporting, Jenkinsfile.
+- **[QA Automation Learning Hub](https://github.com/rnk1708/qa-automation-learning-hub)** — structured guides and practical projects across Java, Selenium, Playwright (UI + API) and API testing. Live site: https://rnk1708.github.io/qa-automation-learning-hub/
+
+## 📬 Reach me
+- Location: Ahmedabad, India — open to QA / SDET / product-support roles
