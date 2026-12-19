@@ -13,4 +13,5 @@ QA Engineer with hands-on experience in manual and automation testing, previousl
 - **[QA Automation Learning Hub](https://github.com/rnk1708/qa-automation-learning-hub)** — structured guides and practical projects across Java, Selenium, Playwright (UI + API) and API testing. Live site: https://rnk1708.github.io/qa-automation-learning-hub/
 
 ## 📬 Reach me
+- LinkedIn: https://www.linkedin.com/in/ronak-maheria
 - Location: Ahmedabad, India — open to QA / SDET / product-support roles
